@@ -20,8 +20,6 @@ services:
     volumes:
       - .:/workspace
       - gradle-cache:/home/gradle/.gradle
-    environment:
-      - SPRING_DATASOURCE_URL=jdbc:mysql://mysql:3306/events
     entrypoint: ["gradle"]
     command: ["test"]
     depends_on:
